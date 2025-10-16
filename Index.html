@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Football Scoreboard</title>
+    <link href="Styles.CSS" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <h1>Football Scoreboard</h1>
+    <!--Team name input section-->
+    <div class="team-inputs">
+      <input type="text" id="teamAInput" placeholder="Enter Team A name" />
+      <span>vs</span>
+      <input type="text" id="teamBInput" placeholder="Enter TeamB name" />
+      <button id="setNames" onclick="setTeamNames()">Set Names</button>
+    </div>
+    <div class="Scoreboard">
+      <div class="team">
+        <h2 id="teamAName">Team A</h2>
+        <div class="score" id="scoreA">0</div>
+        <button onclick="increaseScore('A')">+1 Goal</button>
+      </div>
+      <div class="team">
+        <h2 id="teamBName">Team B</h2>
+        <div class="score" id="scoreB">0</div>
+        <button onclick="increaseScore('B')">+1 Goal</button>
+      </div>
+    </div>
+    <button id="reset" onclick="resetScores()">Reset</button>
+    <script src="script.js"></script>
+  </body>
+</html>
